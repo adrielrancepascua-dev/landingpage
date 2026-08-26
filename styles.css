@@ -1008,37 +1008,120 @@ img {
 
   .nav,
   .wrap {
-    padding-left: 18px;
-    padding-right: 18px;
+    padding-left: max(18px, env(safe-area-inset-left));
+    padding-right: max(18px, env(safe-area-inset-right));
   }
 
   .nav {
-    height: 56px;
-    --nav-h: 56px;
+    height: var(--nav-h);
+    gap: 12px;
+  }
+
+  .nav-brand {
+    gap: 8px;
+    font-size: 12px;
+    min-width: 0;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .nav-page {
+    font-size: 12px;
+    padding: 10px 0;
+  }
+
+  .nav-cta {
+    padding: 10px 14px;
+    font-size: 12px;
+    min-height: 40px;
   }
 
   .hero {
-    min-height: calc(100dvh - 56px);
-    padding: 12px 0 56px;
-    align-items: flex-start;
+    display: block;
+    min-height: 0;
+    padding: 8px 0 36px;
   }
 
   .hero-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: stretch;
   }
 
   .tag-wrap {
     order: -1;
+    justify-content: center;
+    margin: 8px 0 2px;
   }
 
   .tag {
-    width: 200px;
+    width: min(200px, 54vw);
+  }
+
+  .tag-string {
+    top: -28px;
+    height: 30px;
+  }
+
+  .tag-number {
+    font-size: 30px;
+  }
+
+  .tag-content {
+    padding: 32px 10px 6px;
+  }
+
+  .tag-label {
+    font-size: 10px;
+    margin-top: 8px;
+  }
+
+  .tag-sub {
+    font-size: 11px;
   }
 
   .hero h1 {
     max-width: none;
-    font-size: clamp(30px, 9vw, 40px);
+    font-size: clamp(36px, 11.2vw, 48px);
+    line-height: 0.98;
+    margin-bottom: 14px;
+  }
+
+  .hero .sub {
+    font-size: 16px;
+    max-width: none;
+    margin-bottom: 20px;
+  }
+
+  .hero-ctas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 10px;
+  }
+
+  .paper-section {
+    padding: 56px 0;
+  }
+
+  .block-title,
+  .catalog-copy h2,
+  .demo-section h2,
+  .case-section h2,
+  .how-section h2,
+  .price-section h2,
+  .page-hero h1 {
+    max-width: none;
+    font-size: clamp(28px, 8.4vw, 38px);
   }
 
   .ledger-head {
@@ -1048,19 +1131,62 @@ img {
   .ledger-row {
     grid-template-columns: 1fr;
     gap: 8px;
+    padding: 18px 0;
+  }
+
+  .ledger-before,
+  .ledger-after {
+    font-size: 16px;
+  }
+
+  .catalog-section {
+    padding-bottom: 56px;
   }
 
   .catalog-strip {
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 0;
+    margin: 0 0 28px;
+    scrollbar-width: none;
+  }
+
+  .catalog-strip::-webkit-scrollbar {
+    display: none;
   }
 
   .catalog-strip img {
-    height: 160px;
+    flex: 0 0 78%;
+    width: 78%;
+    height: 240px;
+    scroll-snap-align: start;
+  }
+
+  .demo-section,
+  .case-section,
+  .how-section,
+  .price-section {
+    padding-bottom: 56px;
+  }
+
+  .lead {
+    font-size: 16px;
+    margin: -8px 0 24px;
   }
 
   .demo-shot img,
   .shot-media img {
-    height: 210px;
+    height: 240px;
+  }
+
+  .demo-bar {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .proof-grid,
@@ -1070,27 +1196,65 @@ img {
     grid-template-columns: 1fr;
   }
 
+  .price-card {
+    padding: 22px 20px 24px;
+  }
+
   .price-card.featured {
     grid-row: auto;
   }
 
+  .price-amount {
+    font-size: clamp(32px, 10vw, 40px);
+  }
+
   .how-step {
     gap: 8px;
-    padding: 22px 0;
+    padding: 20px 0;
+  }
+
+  .how-step h3 {
+    font-size: 18px;
+  }
+
+  .footer {
+    padding: 36px 0 32px;
+  }
+
+  .footer h2 {
+    font-size: clamp(28px, 8.5vw, 36px);
+  }
+
+  .footer-actions .btn {
+    min-height: 48px;
+    width: min(100%, 320px);
   }
 
   .footer-bottom {
     flex-direction: column;
     text-align: center;
+    margin-top: 48px;
   }
 
-  .block-title,
-  .catalog-copy h2,
-  .demo-section h2,
-  .case-section h2,
-  .how-section h2,
-  .price-section h2 {
-    max-width: none;
+  .page-hero {
+    padding: 28px 0 40px;
+  }
+
+  .feat {
+    padding: 28px 0;
+  }
+
+  .feat-grid {
+    gap: 20px;
+  }
+
+  .feat-paper {
+    margin: 12px 0 40px;
+    padding: 36px 0;
+  }
+
+  .btn:hover {
+    transform: none;
   }
 }
 
