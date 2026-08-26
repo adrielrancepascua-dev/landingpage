@@ -27,3 +27,27 @@ If those stay empty, **Message on Messenger** copies a starter text.
 ## Deploy
 
 Connect this repo to Vercel. Root `.`, no build command.
+
+## Google Search Console
+
+The site now ships `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph tags, and schema for Google.
+
+1. Open [Google Search Console](https://search.google.com/search-console) and add a **URL prefix** property: `https://www.rancepascua.com`
+2. Verify ownership. Easiest: **HTML tag**. Copy the `content` value Google gives you, then add this inside both `<head>` blocks (`index.html` and `features.html`):
+
+```html
+<meta name="google-site-verification" content="PASTE_CODE_HERE" />
+```
+
+Or use **HTML file** upload: drop the `google*.html` file Google gives you in this repo root and deploy.
+
+3. After the site is live, go to **Sitemaps** and submit:
+
+```
+https://www.rancepascua.com/sitemap.xml
+```
+
+4. Use **URL Inspection** on `https://www.rancepascua.com/` and `https://www.rancepascua.com/features`, then request indexing.
+
+Google can take a few days to show queries. Search Console reports who found you. It does not rank you by itself. The titles, location copy, and sitemap are what crawlers actually read.
+
