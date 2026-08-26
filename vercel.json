@@ -12,6 +12,7 @@
   ],
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/features.html", "destination": "/features", "permanent": true }
+    { "source": "/features.html", "destination": "/features", "permanent": true },
+    { "source": "/about.html", "destination": "/about", "permanent": true }
   ]
 }
