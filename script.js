@@ -24,7 +24,7 @@ function applySiteConfig() {
       link.addEventListener("click", async (event) => {
         event.preventDefault();
         const text =
-          "Hi Rance — I saw the multi-branch system. My business is ____, we have ____ branches. What's broken: ____";
+          "Hi Rance - I saw the multi-branch system. My business is ____, we have ____ branches. What's broken: ____";
         const status = document.getElementById("form-status");
         try {
           await navigator.clipboard.writeText(text);
@@ -40,7 +40,7 @@ function applySiteConfig() {
             /* cancelled */
           }
         }
-        if (status) status.textContent = "Copied a starter message — paste it to me on Messenger.";
+        if (status) status.textContent = "Copied a starter message. Paste it to me on Messenger.";
       });
     }
   });
