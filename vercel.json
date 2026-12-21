@@ -5,16 +5,47 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ],
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/about", "destination": "/", "permanent": true },
-    { "source": "/about.html", "destination": "/", "permanent": true },
-    { "source": "/features", "destination": "/#experience", "permanent": true },
-    { "source": "/features.html", "destination": "/#experience", "permanent": true }
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resume.html",
+      "destination": "/resume",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/resume",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/resume",
+      "permanent": true
+    },
+    {
+      "source": "/features",
+      "destination": "/#features",
+      "permanent": true
+    },
+    {
+      "source": "/features.html",
+      "destination": "/#features",
+      "permanent": true
+    }
   ]
 }
