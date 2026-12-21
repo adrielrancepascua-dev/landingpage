@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#14171c" />
+    <meta name="theme-color" content="#183a2a" />
     <title>Flower shop system for orders, stock, and branches | Rance Pascua</title>
     <meta
       name="description"
-      content="A back office for flower shops in Pangasinan: orders, stem counts by color, branch transfers, GCash and cash totals, and staff roles. Running at Papers &amp; Petals across 3 branches."
+      content="A back office for flower shops in Pangasinan: orders, stems by color, branch transfers, GCash and cash totals, and staff roles. Running at Papers &amp; Petals across 3 branches."
     />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Rance Pascua" />
@@ -17,18 +17,18 @@
     <meta property="og:locale" content="en_PH" />
     <meta property="og:site_name" content="Rance Pascua" />
     <meta property="og:url" content="https://www.rancepascua.com/" />
-    <meta property="og:title" content="Run your flower shop from one screen" />
+    <meta property="og:title" content="Run your flower shop without the notebook" />
     <meta
       property="og:description"
-      content="Orders, stems, branches, and sales for flower shops. Running at Papers &amp; Petals across Dagupan, San Carlos, and Urdaneta."
+      content="Orders, stems, branches, and cash for flower shops. Running at Papers &amp; Petals across Dagupan, San Carlos, and Urdaneta."
     />
     <meta property="og:image" content="https://www.rancepascua.com/media/retail-flowers.jpg" />
     <meta property="og:image:alt" content="A flower shop work table with stems, wrappers, and scissors" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Run your flower shop from one screen" />
+    <meta name="twitter:title" content="Run your flower shop without the notebook" />
     <meta
       name="twitter:description"
-      content="Orders, stems, branches, and sales for flower shops. Running at Papers &amp; Petals across 3 branches."
+      content="Orders, stems, branches, and cash for flower shops. Running at Papers &amp; Petals across 3 branches."
     />
     <meta name="twitter:image" content="https://www.rancepascua.com/media/retail-flowers.jpg" />
     <script type="application/ld+json">
@@ -77,7 +77,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&family=Kalam:wght@400;700&family=Courier+Prime:wght@400;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -85,241 +85,484 @@
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
-    <nav class="nav">
-      <a class="nav-brand" href="/">
-        <span class="nav-mono-tag" aria-hidden="true">RP</span>
-        <span class="nav-name">RANCE PASCUA</span>
-      </a>
-      <div class="nav-links">
-        <a href="#features" class="hide-sm">What’s in it</a>
-        <a href="#pricing" class="hide-sm">Pricing</a>
-        <a href="#me" class="hide-sm">About me</a>
-        <a href="#contact" class="nav-cta">Message me</a>
-      </div>
-    </nav>
+    <header class="top">
+      <nav class="nav">
+        <a class="brand" href="/">Rance Pascua</a>
+        <div class="links">
+          <a href="#notebook" class="wide">How it helps</a>
+          <a href="#proof" class="wide">Papers &amp; Petals</a>
+          <a href="#pricing" class="wide">Pricing</a>
+          <a href="#contact" class="pill">Message me</a>
+        </div>
+      </nav>
 
-    <main id="main">
-      <!-- Hero -->
-      <section class="hero">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="kicker">For flower shops in Pangasinan</p>
-            <h1 class="display">Run your flower shop from one screen, not five Messenger chats.</h1>
-            <p class="sub">
-              Orders, stems by color, branches, and the day’s cash and GCash, in a system made for how flower shops work.
-              Already running every day at Papers &amp; Petals.
-            </p>
-            <div class="hero-ctas">
-              <a href="#contact" class="btn btn-primary">Message me</a>
-              <a href="https://flowershop-demo.vercel.app" class="btn btn-ghost" target="_blank" rel="noopener">Try the demo</a>
-            </div>
+      <section class="hero" id="main">
+        <div class="hero-copy">
+          <h1>Run your flower shop without the notebook.</h1>
+          <p class="sub">
+            Orders, stems by color, every branch, and the day’s cash and GCash in one place. Built for how flower shops work,
+            and already running every day at Papers &amp; Petals in Dagupan, San Carlos, and Urdaneta.
+          </p>
+          <div class="ctas">
+            <a class="btn rose" href="https://m.me/RANCEADRIELM.PASCUA" target="_blank" rel="noopener">Message me on Messenger</a>
+            <a class="btn line" href="https://flowershop-demo.vercel.app" target="_blank" rel="noopener">Open the demo</a>
           </div>
-          <figure class="hero-photo">
-            <img src="media/retail-flowers.jpg" width="1400" height="933" alt="A flower shop work table with stems, wrappers, and scissors" />
-            <div class="tag" aria-label="Papers and Petals, July 2026: 565 orders, 626,265 pesos gross">
-              <div class="tag-num">₱626K</div>
-              <div class="tag-label">gross in July 2026</div>
-              <div class="tag-rule"></div>
-              <div class="tag-sub">565 orders · 3 branches</div>
-              <div class="tag-sub">Papers &amp; Petals</div>
-            </div>
-          </figure>
+          <p class="note">The order slip in the drawing is sample data, printed the way the system prints real ones.</p>
+        </div>
+        <div class="hero-art">
+          <svg class="art" viewBox="0 0 480 750" role="img" aria-labelledby="art-t"><title id="art-t">A bouquet of roses wrapped in kraft paper, with a printed order slip tied to the ribbon</title>
+<defs>
+<linearGradient id="kl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6cb9c"/><stop offset="1" stop-color="#c9a46f"/></linearGradient>
+<linearGradient id="kr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8935f"/><stop offset="1" stop-color="#94703f"/></linearGradient>
+<linearGradient id="pw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbd6e0"/><stop offset="1" stop-color="#ee9fb5"/></linearGradient>
+<linearGradient id="rb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec5b80"/><stop offset="1" stop-color="#c02a52"/></linearGradient>
+<radialGradient id="rs" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#f2607f"/><stop offset=".7" stop-color="#cf2f50"/><stop offset="1" stop-color="#a51f3e"/></radialGradient>
+</defs>
+<circle cx="250" cy="300" r="235" fill="#1f4a33"/><circle cx="250" cy="300" r="175" fill="#265a3f"/>
+<ellipse cx="262" cy="640" rx="150" ry="16" fill="#0f2a1d" opacity=".55"/>
+<path d="M60 175 C140 140 330 120 420 160 L305 470 L195 470 Z" fill="url(#pw)"/>
+<path d="M330 135 C380 140 405 150 420 160 L305 470 Z" fill="#e48aa3" opacity=".7"/>
+<path d="M170 230 Q152 192 109 195 Q128 233 170 230 Z" fill="#2f6b45"/>
+<path d="M170 230 Q152 192 109 195 Z" fill="#418a59"/>
+<path d="M170 230 L109 195" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M150 250 Q109 239 84 274 Q125 285 150 250 Z" fill="#2f6b45"/>
+<path d="M150 250 Q109 239 84 274 Z" fill="#418a59"/>
+<path d="M150 250 L84 274" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M330 220 Q372 223 391 185 Q348 182 330 220 Z" fill="#2f6b45"/>
+<path d="M330 220 Q372 223 391 185 Z" fill="#418a59"/>
+<path d="M330 220 L391 185" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M350 250 Q375 285 416 274 Q391 239 350 250 Z" fill="#2f6b45"/>
+<path d="M350 250 Q375 285 416 274 Z" fill="#418a59"/>
+<path d="M350 250 L416 274" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M250 190 Q271 153 244 120 Q223 157 250 190 Z" fill="#2f6b45"/>
+<path d="M250 190 Q271 153 244 120 Z" fill="#418a59"/>
+<path d="M250 190 L244 120" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M200 200 Q203 158 165 139 Q162 182 200 200 Z" fill="#2f6b45"/>
+<path d="M200 200 Q203 158 165 139 Z" fill="#418a59"/>
+<path d="M200 200 L165 139" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M300 190 Q338 172 335 129 Q297 148 300 190 Z" fill="#2f6b45"/>
+<path d="M300 190 Q338 172 335 129 Z" fill="#418a59"/>
+<path d="M300 190 L335 129" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M140 300 Q101 282 71 312 Q110 330 140 300 Z" fill="#2f6b45"/>
+<path d="M140 300 Q101 282 71 312 Z" fill="#418a59"/>
+<path d="M140 300 L71 312" stroke="#1f4d31" stroke-width="1.5"/>
+<path d="M370 300 Q400 330 439 312 Q409 282 370 300 Z" fill="#2f6b45"/>
+<path d="M370 300 Q400 330 439 312 Z" fill="#418a59"/>
+<path d="M370 300 L439 312" stroke="#1f4d31" stroke-width="1.5"/>
+<line x1="118" y1="210" x2="106" y2="171" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="128" y2="167" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="120" y2="183" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="88" y2="190" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="87" y2="186" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="89" y2="168" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="113" y2="208" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="92" y2="175" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="127" y2="214" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="123" y2="184" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="150" y2="165" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="142" y2="179" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="94" y2="169" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="105" y2="207" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="96" y2="194" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="118" y1="210" x2="127" y2="183" stroke="#6f9a6a" stroke-width="1"/>
+<circle cx="127" cy="175" r="4" fill="#ffffff"/>
+<circle cx="130" cy="174" r="3" fill="#ffffff"/>
+<circle cx="99" cy="200" r="3" fill="#ffffff"/>
+<circle cx="127" cy="198" r="4" fill="#ffffff"/>
+<circle cx="138" cy="189" r="3" fill="#ffffff"/>
+<circle cx="129" cy="210" r="4.5" fill="#ffffff"/>
+<circle cx="118" cy="205" r="3" fill="#ffffff"/>
+<circle cx="146" cy="208" r="4.5" fill="#ffffff"/>
+<circle cx="88" cy="167" r="3.5" fill="#ffffff"/>
+<circle cx="119" cy="212" r="3.5" fill="#ffffff"/>
+<circle cx="141" cy="175" r="4.5" fill="#ffffff"/>
+<circle cx="95" cy="172" r="4" fill="#ffffff"/>
+<circle cx="123" cy="171" r="4" fill="#ffffff"/>
+<circle cx="112" cy="176" r="3" fill="#ffffff"/>
+<circle cx="142" cy="174" r="3" fill="#ffffff"/>
+<circle cx="112" cy="192" r="4.5" fill="#ffffff"/>
+<line x1="395" y1="285" x2="413" y2="271" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="408" y2="251" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="414" y2="275" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="398" y2="255" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="403" y2="277" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="393" y2="279" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="400" y2="288" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="383" y2="244" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="411" y2="245" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="420" y2="281" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="417" y2="279" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="402" y2="262" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="402" y2="250" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="395" y1="285" x2="408" y2="289" stroke="#6f9a6a" stroke-width="1"/>
+<circle cx="413" cy="263" r="3" fill="#ffffff"/>
+<circle cx="371" cy="260" r="4" fill="#ffffff"/>
+<circle cx="390" cy="250" r="4.5" fill="#ffffff"/>
+<circle cx="370" cy="272" r="4.5" fill="#ffffff"/>
+<circle cx="367" cy="272" r="3" fill="#ffffff"/>
+<circle cx="369" cy="281" r="3" fill="#ffffff"/>
+<circle cx="411" cy="262" r="4" fill="#ffffff"/>
+<circle cx="420" cy="276" r="3.5" fill="#ffffff"/>
+<circle cx="415" cy="241" r="4.5" fill="#ffffff"/>
+<circle cx="411" cy="261" r="4.5" fill="#ffffff"/>
+<circle cx="367" cy="264" r="4" fill="#ffffff"/>
+<circle cx="382" cy="278" r="4.5" fill="#ffffff"/>
+<circle cx="419" cy="257" r="4.5" fill="#ffffff"/>
+<circle cx="382" cy="257" r="3" fill="#ffffff"/>
+<line x1="300" y1="138" x2="303" y2="107" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="306" y2="116" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="286" y2="109" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="290" y2="112" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="317" y2="142" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="306" y2="138" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="328" y2="134" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="298" y2="135" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="300" y2="119" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="315" y2="115" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="283" y2="133" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="308" y2="113" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="305" y2="133" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="300" y1="138" x2="297" y2="108" stroke="#6f9a6a" stroke-width="1"/>
+<circle cx="313" cy="138" r="3" fill="#ffffff"/>
+<circle cx="303" cy="126" r="4" fill="#ffffff"/>
+<circle cx="292" cy="124" r="3" fill="#ffffff"/>
+<circle cx="278" cy="135" r="4" fill="#ffffff"/>
+<circle cx="319" cy="98" r="3" fill="#ffffff"/>
+<circle cx="279" cy="135" r="4.5" fill="#ffffff"/>
+<circle cx="287" cy="120" r="4.5" fill="#ffffff"/>
+<circle cx="315" cy="95" r="4.5" fill="#ffffff"/>
+<circle cx="300" cy="104" r="3.5" fill="#ffffff"/>
+<circle cx="326" cy="104" r="4" fill="#ffffff"/>
+<circle cx="281" cy="128" r="3.5" fill="#ffffff"/>
+<circle cx="290" cy="117" r="3" fill="#ffffff"/>
+<circle cx="272" cy="109" r="3.5" fill="#ffffff"/>
+<circle cx="294" cy="118" r="4.5" fill="#ffffff"/>
+<line x1="185" y1="150" x2="185" y2="124" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="183" y2="143" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="198" y2="143" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="169" y2="124" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="171" y2="130" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="202" y2="135" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="208" y2="111" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="202" y2="139" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="205" y2="111" stroke="#6f9a6a" stroke-width="1"/>
+<line x1="185" y1="150" x2="181" y2="136" stroke="#6f9a6a" stroke-width="1"/>
+<circle cx="175" cy="142" r="4.5" fill="#ffffff"/>
+<circle cx="188" cy="116" r="4" fill="#ffffff"/>
+<circle cx="163" cy="135" r="3.5" fill="#ffffff"/>
+<circle cx="183" cy="126" r="3" fill="#ffffff"/>
+<circle cx="195" cy="138" r="3.5" fill="#ffffff"/>
+<circle cx="179" cy="148" r="4" fill="#ffffff"/>
+<circle cx="169" cy="130" r="3" fill="#ffffff"/>
+<circle cx="187" cy="121" r="3.5" fill="#ffffff"/>
+<circle cx="189" cy="112" r="4.5" fill="#ffffff"/>
+<circle cx="191" cy="115" r="4" fill="#ffffff"/>
+<circle cx="125" cy="265" r="30" fill="#f5c542"/>
+<circle cx="125" cy="265" r="21.6" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="15.0" stroke-dasharray="3 4"/>
+<circle cx="125" cy="265" r="9.0" fill="#c98f12"/>
+<circle cx="400" cy="185" r="27" fill="#fbfbf5"/>
+<circle cx="400" cy="185" r="19.4" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="13.5" stroke-dasharray="3 4"/>
+<circle cx="400" cy="185" r="8.1" fill="#e0b43a"/>
+<circle cx="355" cy="300" r="24" fill="#f5c542"/>
+<circle cx="355" cy="300" r="17.3" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="12.0" stroke-dasharray="3 4"/>
+<circle cx="355" cy="300" r="7.2" fill="#c98f12"/>
+<circle cx="185" cy="215" r="44" fill="url(#rs)"/>
+<path d="M161 219 A24 24 0 0 1 207 206" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M205 228 A18 18 0 0 1 172 226" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M176 213 A9 9 0 1 1 190 220" fill="none" stroke="#8a1733" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M152 204 A35 35 0 0 1 181 180" fill="none" stroke="#ff9fb4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<circle cx="275" cy="180" r="48" fill="url(#rs)"/>
+<path d="M249 185 A26 26 0 0 1 299 170" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M297 194 A19 19 0 0 1 261 192" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M265 178 A10 10 0 1 1 281 186" fill="none" stroke="#8a1733" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M239 168 A38 38 0 0 1 270 142" fill="none" stroke="#ff9fb4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<circle cx="345" cy="235" r="40" fill="url(#rs)"/>
+<path d="M323 239 A22 22 0 0 1 365 227" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M363 247 A16 16 0 0 1 333 245" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M337 233 A8 8 0 1 1 350 240" fill="none" stroke="#8a1733" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M315 225 A32 32 0 0 1 341 203" fill="none" stroke="#ff9fb4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<circle cx="230" cy="270" r="42" fill="url(#rs)"/>
+<path d="M207 274 A23 23 0 0 1 251 262" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M249 283 A17 17 0 0 1 217 280" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M222 268 A8 8 0 1 1 235 275" fill="none" stroke="#8a1733" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M198 260 A34 34 0 0 1 226 236" fill="none" stroke="#ff9fb4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<circle cx="305" cy="290" r="38" fill="url(#rs)"/>
+<path d="M284 294 A21 21 0 0 1 324 282" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M322 301 A15 15 0 0 1 294 300" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M297 288 A8 8 0 1 1 310 295" fill="none" stroke="#8a1733" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M276 280 A30 30 0 0 1 301 260" fill="none" stroke="#ff9fb4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<circle cx="160" cy="290" r="30" fill="url(#rs)"/>
+<path d="M144 293 A16 16 0 0 1 175 284" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M174 299 A12 12 0 0 1 151 298" fill="none" stroke="#9e1d3b" stroke-width="3" stroke-linecap="round"/>
+<path d="M154 288 A6 6 0 1 1 164 294" fill="none" stroke="#8a1733" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M138 282 A24 24 0 0 1 157 266" fill="none" stroke="#ff9fb4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M95 255 Q170 300 250 285 L255 590 Z" fill="url(#kl)"/>
+<path d="M250 285 Q330 290 400 240 L255 590 Z" fill="url(#kr)"/>
+<path d="M95 255 Q170 300 250 285 L246 302 Q170 318 106 274 Z" fill="#f0dcb6"/>
+<path d="M175 305 L252 560 M205 300 L254 520" stroke="#a8834f" stroke-width="1.5" opacity=".55"/>
+<path d="M300 290 L258 560" stroke="#7d5c32" stroke-width="1.5" opacity=".6"/>
+<path d="M194 462 L308 462 L300 482 L203 482 Z" fill="url(#rb)"/>
+<path d="M250 470 C195 420 160 455 195 488 C212 498 235 482 250 470 Z" fill="url(#rb)"/>
+<path d="M250 470 C305 420 340 455 305 488 C288 498 265 482 250 470 Z" fill="#c02a52"/>
+<path d="M212 462 C220 450 235 458 242 466" stroke="#ff9fb4" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M244 476 L210 550 L226 542 L234 558 L256 478 Z" fill="#d23a62"/>
+<path d="M256 476 L280 546 L266 540 L256 556 L246 478 Z" fill="#b02449"/>
+<circle cx="250" cy="472" r="11" fill="#e2416a"/>
+<path d="M254 476 C290 510 320 510 334 484" stroke="#f3efe6" stroke-width="1.5" fill="none"/>
+<g transform="translate(288 478) rotate(6)">
+<rect x="3" y="4" width="168" height="252" fill="#0f2a1d" opacity=".35"/>
+<path d="M0 0 H168 V244 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 l-7 -6 l-7 6 Z" fill="#fbfaf6"/>
+<circle cx="46" cy="8" r="3.5" fill="#183a2a"/>
+<text x="84" y="28" text-anchor="middle" class="slip-h">Order slip</text>
+<line x1="12" y1="38" x2="156" y2="38" stroke="#9a9a92" stroke-dasharray="3 3"/>
+<text x="12" y="52" class="slip">Order</text>
+<text x="156" y="52" text-anchor="end" class="slip">#0214-07</text>
+<text x="12" y="67" class="slip">Pickup</text>
+<text x="156" y="67" text-anchor="end" class="slip">Sun, Feb 14</text>
+<text x="12" y="82" class="slip">Time</text>
+<text x="156" y="82" text-anchor="end" class="slip">10:00 AM</text>
+<text x="12" y="97" class="slip">Branch</text>
+<text x="156" y="97" text-anchor="end" class="slip">Dagupan</text>
+<line x1="12" y1="106" x2="156" y2="106" stroke="#9a9a92" stroke-dasharray="3 3"/>
+<text x="12" y="120" class="slip">12 red roses</text>
+<text x="12" y="135" class="slip">Baby’s breath</text>
+<text x="12" y="150" class="slip">Kraft wrap</text>
+<line x1="12" y1="159" x2="156" y2="159" stroke="#9a9a92" stroke-dasharray="3 3"/>
+<text x="12" y="173" class="slip">Downpayment</text>
+<text x="156" y="173" text-anchor="end" class="slip">₱500</text>
+<text x="12" y="188" class="slip">Balance</text>
+<text x="156" y="188" text-anchor="end" class="slip">₱1,300</text>
+<text x="12" y="203" class="slip">Photo</text>
+<text x="156" y="203" text-anchor="end" class="slip">sent</text>
+</g></svg>
+
         </div>
       </section>
+    </header>
 
-      <!-- Pain -->
-      <section class="paper">
-        <div class="wrap">
-          <h2 class="section-h">Sound familiar?</h2>
-          <div class="ledger">
-            <div class="ledger-head"><div>Right now</div><div>With the system</div></div>
-            <div class="ledger-row">
-              <div class="before">Orders scattered across Messenger, the page inbox, and a notebook</div>
-              <div class="after">Every order on one calendar: pickup, delivery, or walk-in, with downpayment and balance</div>
-            </div>
-            <div class="ledger-row">
-              <div class="before">Counting roses by hand at closing to see what’s left</div>
-              <div class="after">Stock by flower and color, plus wrappers and add-ons, per branch</div>
-            </div>
-            <div class="ledger-row">
-              <div class="before">Calling the other branch to ask if they still have red roses</div>
-              <div class="after">See every branch’s stock and send a transfer the other branch confirms</div>
-            </div>
-            <div class="ledger-row">
-              <div class="before">Cash and GCash totals that never quite match</div>
-              <div class="after">Sales split by cash, GCash, Maya, and bank, with expected cash on hand</div>
-            </div>
-            <div class="ledger-row">
-              <div class="before">Valentine’s week turns into chaos</div>
-              <div class="after">Each day’s count on the calendar, so you see the rush before it hits</div>
-            </div>
+    <main>
+      <!-- Notebook vs system -->
+      <section class="band paper" id="notebook">
+        <div class="inner">
+          <h2>The same Valentine’s orders, in the notebook and in the system.</h2>
+          <p class="intro">
+            Most shops keep orders in a notebook, a Messenger inbox, and the owner’s memory. That holds until the week before
+            February 14.
+          </p>
+
+          <div class="compare">
+            <figure class="notebook" aria-label="A handwritten order notebook">
+              <div class="page">
+                <p>Joy, 12 red roses, pick up 14th 10am <span class="q">DP 500 gcash??</span></p>
+                <p><s>Mark, 2 doz mix, deliver</s> San Carlos na daw, <span class="q">paid na?</span></p>
+                <p>Ate Liza, sunflower x3 + choco, Feb 13, bal 650</p>
+                <p class="scrawl">red roses ubos na sa Urdaneta, call Dagupan!!</p>
+                <p class="faint">cash 6,947 / gcash 13,030 … kulang 200?</p>
+              </div>
+              <figcaption>Before</figcaption>
+            </figure>
+
+            <figure class="system">
+              <div class="screen">
+                <div class="screen-bar">
+                  <span>Orders</span>
+                  <span>Feb 13 to 14</span>
+                </div>
+                <div class="tbl">
+                  <table>
+                    <thead>
+                      <tr><th>Customer</th><th>Pickup</th><th>Branch</th><th>Balance</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Joy</td><td>Sun, Feb 14, 10:00</td><td>Dagupan</td><td>₱1,300</td></tr>
+                      <tr><td>Mark</td><td>Sun, Feb 14, delivery</td><td>San Carlos</td><td><span class="paid">Paid</span></td></tr>
+                      <tr><td>Liza</td><td>Sat, Feb 13, 3:00</td><td>Urdaneta</td><td>₱650</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="transfer">
+                  <strong>Transfer</strong> 24 red roses, Dagupan to Urdaneta.
+                  <span class="wait">Waiting for Urdaneta to confirm</span>
+                </div>
+                <div class="cash">
+                  <div><span>Cash</span><b>₱6,947</b></div>
+                  <div><span>GCash</span><b>₱13,030</b></div>
+                  <div class="hl"><span>Cash on hand</span><b>₱4,384</b></div>
+                </div>
+              </div>
+              <figcaption>After</figcaption>
+            </figure>
           </div>
+          <p class="small">Sample orders. The cash figures come from a real Papers &amp; Petals daily report.</p>
         </div>
       </section>
 
       <!-- Proof -->
-      <section class="proof" id="proof">
-        <div class="wrap">
-          <h2 class="section-h">Already running at Papers &amp; Petals.</h2>
-          <p class="lead">
-            A flower shop with branches in Dagupan, San Carlos, and Urdaneta. They dropped paper records completely, and more than
-            10 staff use the system every day.
-          </p>
+      <section class="band kraft" id="proof">
+        <div class="inner">
+          <h2>Papers &amp; Petals logged 565 orders and ₱626,265 in July 2026.</h2>
+          <div class="figs">
+            <div><b>3</b><span>branches on one system</span></div>
+            <div><b>10+</b><span>staff using it every day</span></div>
+            <div><b>0</b><span>paper records left</span></div>
+          </div>
 
           <div class="proof-grid">
-            <div class="receipt">
-              <div class="receipt-title">Papers &amp; Petals</div>
-              <div class="receipt-row"><span>Business</span><span>Flower shop</span></div>
-              <div class="receipt-row"><span>Branches</span><span>3</span></div>
-              <div class="receipt-row"><span>Staff on it daily</span><span>10+</span></div>
-              <div class="receipt-row"><span>Paper records</span><span>None now</span></div>
-              <div class="receipt-row"><span>Orders, July 2026</span><span>565</span></div>
-              <div class="receipt-divider"></div>
-              <div class="receipt-total"><span>Gross, July</span><span>₱626,265</span></div>
-              <img class="receipt-shot" src="proof/monthly-summary.png" width="409" height="287" loading="lazy" alt="Monthly summary from the live system: July 2026, 565 orders, ₱626,265." />
+            <div class="bars-box">
+              <h3>Orders per day, first week of August 2026</h3>
+              <div class="bars" id="bars">
+                <div class="bar peak"><span>Sat 1</span><i style="--w: 100%"></i><b>86</b></div>
+                <div class="bar"><span>Sun 2</span><i style="--w: 29%"></i><b>25</b></div>
+                <div class="bar"><span>Mon 3</span><i style="--w: 6%"></i><b>5</b></div>
+                <div class="bar"><span>Tue 4</span><i style="--w: 16%"></i><b>14</b></div>
+                <div class="bar"><span>Wed 5</span><i style="--w: 13%"></i><b>11</b></div>
+                <div class="bar"><span>Thu 6</span><i style="--w: 10%"></i><b>9</b></div>
+                <div class="bar"><span>Fri 7</span><i style="--w: 15%"></i><b>13</b></div>
+                <div class="bar"><span>Sat 8</span><i style="--w: 33%"></i><b>28</b></div>
+              </div>
+              <p class="small">A day with 86 orders is where a notebook breaks. Counts come from the orders calendar screenshot.</p>
             </div>
-
             <figure class="shot">
-              <img src="proof/orders.png" width="857" height="628" loading="lazy" alt="Orders calendar for August 2026 across all branches, with 86 orders on August 1." />
-              <figcaption>The orders calendar. August 1 had 86 orders in one day.</figcaption>
+              <img src="proof/orders.png" width="857" height="628" loading="lazy" alt="The Papers & Petals orders calendar for August 2026, with 86 orders on August 1." />
+              <figcaption>The orders calendar, all branches.</figcaption>
             </figure>
-
             <figure class="shot">
-              <img src="proof/reports.png" width="859" height="590" loading="lazy" alt="Daily report for all branches: total sales, expenses, cost of goods, net sales, sales by cash, GCash, Maya Terminal, and BPI, and cash on hand." />
-              <figcaption>The daily report: sales, costs, net, and how much cash should be in the drawer.</figcaption>
+              <img src="proof/reports.png" width="859" height="590" loading="lazy" alt="The Papers & Petals daily report: sales, expenses, cost of goods, net sales, payments by cash, GCash, Maya Terminal, and BPI, and cash on hand." />
+              <figcaption>The daily report: sales, costs, and the cash that should be in the drawer.</figcaption>
             </figure>
           </div>
-          <p class="fine">Screenshots and numbers from the live Papers &amp; Petals system, shared with their permission.</p>
+          <p class="small">Screenshots and numbers from the live Papers &amp; Petals system, shared with their permission.</p>
         </div>
       </section>
 
       <!-- Features -->
-      <section class="paper" id="features">
-        <div class="wrap">
-          <h2 class="section-h">What’s in it</h2>
-          <div class="feature-grid">
-            <article class="feature">
+      <section class="band white" id="features">
+        <div class="inner">
+          <h2>Everything a flower shop counts, in one place.</h2>
+          <div class="feats">
+            <article>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="8" width="30" height="27" rx="3"/><path d="M5 15h30M13 5v6M27 5v6"/><circle cx="14" cy="23" r="2"/><circle cx="20" cy="23" r="2"/><circle cx="26" cy="23" r="2"/><circle cx="14" cy="29" r="2"/></svg>
               <h3>Orders</h3>
-              <p>Calendar and list. Pickup, delivery, or walk-in. Downpayment and balance tracked. Attach a photo of the finished bouquet before it goes out.</p>
+              <p>A calendar and a list for pickups, deliveries, and walk-ins, with downpayment and balance. Staff attach a photo of the finished bouquet before it leaves.</p>
             </article>
-            <article class="feature">
-              <h3>Stock</h3>
-              <p>Every flower by color, plus wrappers, ribbons, and gift items. Each branch keeps its own count.</p>
+            <article>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="11" r="6"/><path d="M20 17v19M20 27c-5 0-9-3-10-7 5 0 9 3 10 7zM20 24c4 0 7-3 8-6-4 0-7 2-8 6z"/></svg>
+              <h3>Stems by color</h3>
+              <p>Every flower counted by color, plus wrappers, ribbons, and gift items. Each branch keeps its own stock.</p>
             </article>
-            <article class="feature">
+            <article>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 18l7-6 7 6v16H3zM23 18l7-6 7 6v16H23z"/><path d="M14 8c4-4 8-4 12 0M23 5l3 3-3 3"/></svg>
               <h3>Branch transfers</h3>
-              <p>Send stems from one branch to another. The stock only moves once the receiving branch confirms.</p>
+              <p>Send stems from one branch to another. The count only moves when the receiving branch confirms they arrived.</p>
             </article>
-            <article class="feature">
-              <h3>Payments and cash</h3>
-              <p>Cash, GCash, Maya, and bank kept apart. Staff log expenses, and the day ends with the cash you should have on hand.</p>
+            <article>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="16" cy="12" rx="11" ry="5"/><path d="M5 12v7c0 3 5 5 11 5s11-2 11-5v-7"/><rect x="21" y="22" width="15" height="12" rx="2"/><path d="M25 28h7"/></svg>
+              <h3>Cash and GCash</h3>
+              <p>Cash, GCash, Maya, and bank kept apart. Staff log expenses, and each day ends with the cash that should be on hand.</p>
             </article>
-            <article class="feature">
+            <article>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="13" r="5"/><path d="M4 33c0-6 4-10 10-10s10 4 10 10"/><circle cx="28" cy="15" r="4"/><path d="M26 23c6 0 10 3 10 9"/></svg>
               <h3>Staff and roles</h3>
-              <p>Owner, co-admin, and staff accounts. Staff see only their own branch. Supplier costs stay with the owner.</p>
+              <p>Owner, co-admin, and staff accounts. Staff see only their own branch, and supplier costs stay with the owner.</p>
             </article>
-            <article class="feature">
+            <article>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 4h16l7 7v25H9z"/><path d="M25 4v7h7"/><path d="M15 30v-6M20 30v-10M25 30v-8"/></svg>
               <h3>Reports</h3>
-              <p>Daily, weekly, and monthly sales by branch, net of expenses and supplier costs. Printable.</p>
+              <p>Daily, weekly, and monthly sales by branch, after expenses and supplier costs. Ready to print.</p>
             </article>
           </div>
+
           <div class="addon">
-            <div>
-              <h3>Optional: an online order page</h3>
-              <p>
-                Customers build a bouquet and book a date with ₱0 due at checkout. They pay the downpayment only after you confirm.
-                Papers &amp; Petals runs theirs at <a href="https://order.papersandpetals.ph" target="_blank" rel="noopener">order.papersandpetals.ph</a>.
-              </p>
-            </div>
+            <h3>Want customers to order online too?</h3>
+            <p>
+              An order page is an optional add-on. Customers build a bouquet and book a date with ₱0 due at checkout, then pay the
+              downpayment once you confirm. Papers &amp; Petals runs theirs at
+              <a href="https://order.papersandpetals.ph" target="_blank" rel="noopener">order.papersandpetals.ph</a>.
+            </p>
           </div>
         </div>
       </section>
 
-      <!-- How -->
-      <section class="how">
-        <div class="wrap">
-          <h2 class="section-h">You don’t set anything up. I do.</h2>
+      <!-- Steps -->
+      <section class="band leaf" id="how">
+        <div class="inner">
+          <h2>You don’t set anything up. I do.</h2>
           <ol class="steps">
             <li>
-              <span class="step-n">1</span>
               <h3>Tell me how your shop runs</h3>
               <p>Your branches, flowers, staff, and how orders come in today. In person or on a call.</p>
             </li>
             <li>
-              <span class="step-n">2</span>
               <h3>I set it up for your shop</h3>
-              <p>Your catalog, colors, prices, branches, and staff accounts, on the same system Papers &amp; Petals uses.</p>
+              <p>Your flowers, colors, prices, branches, and staff accounts, on the same system Papers &amp; Petals uses.</p>
             </li>
             <li>
-              <span class="step-n">3</span>
               <h3>Your team uses it, I look after it</h3>
-              <p>I show your staff how it works, and you message me when something needs changing.</p>
+              <p>I show your staff how it works. When something needs changing, you message me.</p>
             </li>
           </ol>
         </div>
       </section>
 
       <!-- Pricing -->
-      <section class="paper" id="pricing">
-        <div class="wrap">
-          <h2 class="section-h">Pricing</h2>
-          <div class="price-grid">
-            <article class="price">
-              <div class="price-kind">One branch</div>
-              <div class="price-amount">₱35–45K</div>
+      <section class="band paper" id="pricing">
+        <div class="inner">
+          <h2>One-time setup, then a small monthly fee.</h2>
+          <div class="prices">
+            <article>
+              <h3>One branch</h3>
+              <p class="amt">₱35–45K</p>
               <p>Orders, stock, payments, staff, and reports for a single shop.</p>
             </article>
-            <article class="price featured">
-              <div class="price-kind">Multi-branch</div>
-              <div class="price-amount">₱60–100K</div>
+            <article class="main">
+              <h3>Multi-branch</h3>
+              <p class="amt">₱60–100K</p>
               <p>What Papers &amp; Petals runs: every branch, transfers, roles, and branch reports. Priced by how many branches you have.</p>
             </article>
-            <article class="price">
-              <div class="price-kind">Support and hosting</div>
-              <div class="price-amount">from ₱3K/mo</div>
+            <article>
+              <h3>Support and hosting</h3>
+              <p class="amt">₱3K+ <small>a month</small></p>
               <p>Keeps it online and covers my time when something needs adjusting. Goes up with branch count.</p>
             </article>
           </div>
-          <p class="fine dark">The setup is a one-time payment. The online order page is quoted separately if you want it.</p>
+          <p class="small">The online order page is quoted separately if you want it.</p>
         </div>
       </section>
 
       <!-- Me -->
-      <section class="me" id="me">
-        <div class="wrap me-grid">
-          <figure class="me-photo">
-            <img src="media/rance.jpg" width="731" height="1024" loading="lazy" alt="Rance Pascua" />
-          </figure>
-          <div class="me-copy">
-            <h2 class="section-h">Who you’ll be working with</h2>
+      <section class="band white" id="me">
+        <div class="inner me">
+          <img src="media/rance.jpg" width="731" height="1024" alt="Rance Pascua" />
+          <div>
+            <h2>You’ll be talking to me, not an agency.</h2>
             <p>
               I’m Rance, a nursing student from Aguilar, Pangasinan. I built this system for Papers &amp; Petals with AI coding
               tools, and I set it up and look after it myself.
             </p>
             <p>
-              No agency and no middleman. When you message about your shop, you’re talking to the person who will set it up
-              and answer when something needs fixing.
+              When you message about your shop, you’re talking to the person who will set it up and answer when something
+              needs fixing.
             </p>
-            <a class="text-link" href="/resume">Read my resume →</a>
+            <a class="more" href="/resume">Read my resume</a>
           </div>
         </div>
       </section>
 
       <!-- Contact -->
-      <section class="contact" id="contact">
-        <div class="wrap">
-          <h2 class="display">Tell me about your shop.</h2>
+      <section class="band leaf contact" id="contact">
+        <div class="inner">
+          <h2>Tell me about your shop.</h2>
           <p>Your shop’s name, how many branches, and what’s giving you the most trouble right now. I’ll tell you honestly if this is a fit.</p>
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="https://m.me/RANCEADRIELM.PASCUA" target="_blank" rel="noopener">Message on Messenger</a>
-            <a class="btn btn-ghost" href="tel:+639454903281">Call 0945 490 3281</a>
-            <a class="btn btn-ghost" href="mailto:adrielrancepascua@gmail.com">Email me</a>
-          </div>
-          <div class="footer-bottom">
-            <div>© <span data-year>2026</span> Rance Pascua</div>
-            <div><a href="/resume">Resume</a> · Aguilar, Pangasinan</div>
+          <div class="ctas">
+            <a class="btn rose" href="https://m.me/RANCEADRIELM.PASCUA" target="_blank" rel="noopener">Message me on Messenger</a>
+            <a class="btn line" href="tel:+639454903281">Call 0945 490 3281</a>
+            <a class="btn line" href="mailto:adrielrancepascua@gmail.com">Email me</a>
           </div>
         </div>
+        <footer class="foot">
+          <span>© <span data-year>2026</span> Rance Pascua, Aguilar, Pangasinan</span>
+          <a href="/resume">Resume</a>
+        </footer>
       </section>
     </main>
 
