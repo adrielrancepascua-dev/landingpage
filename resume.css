@@ -229,7 +229,7 @@ h3 {
   list-style: none;
   margin-top: 18px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 6px 24px;
   font-size: 14px;
 }
@@ -251,7 +251,7 @@ h3 {
 /* Stats */
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-bottom: 1px solid var(--rule);
 }
 
@@ -510,7 +510,11 @@ h3 {
   }
 
   .stats {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .stat-num {
+    font-size: clamp(20px, 7vw, 28px);
   }
 
   .stat:nth-child(3) {
